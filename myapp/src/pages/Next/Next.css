@@ -1,0 +1,73 @@
+.input{
+    width: 700px;
+    height: 50px;
+    font-size: 16px;
+    padding: 8px 12px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    margin-left: 30%;
+   margin-top: 80px;
+}
+.menu-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.search-box {
+  width: 50%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+
+.food-row {
+  display: flex;
+  gap: 30px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.food-card {
+  display: flex;
+  flex: 1 1 20%;
+  max-width: 30%;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+}
+
+.food-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.food-card img:hover {
+  transform: scale(1.1);
+}
+
+.food-card p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+.erro{
+  position: absolute;
+  bottom: 20px;
+ margin-bottom: 840px;
+ margin-left: 30px;
+  border: none;
+  background-color: #ff6600;
+  color: #fff;
+  font-size: 20px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+}
